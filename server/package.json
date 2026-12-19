@@ -15,7 +15,7 @@
   "dependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
-    "@types/node": "^22.10.0",
+    "@types/node": "^24.0.0",
     "@types/pg": "^8.11.10",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
@@ -26,5 +26,8 @@
   },
   "devDependencies": {
     "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
